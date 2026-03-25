@@ -1,0 +1,103 @@
+@import url('https://googleapis.com');
+
+body {
+    font-family: 'Ubuntu', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a2e; /* Темный фон (ночное небо) */
+    color: #e9ecef;
+}
+
+/* Класс выравнивания по центру из задания */
+.center {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Навигация */
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 30px 0;
+}
+
+.nav-btn {
+    text-decoration: none;
+    padding: 12px 25px;
+    background: transparent;
+    border: 2px solid #4ecca3;
+    color: #4ecca3;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-btn:hover, .nav-btn.active {
+    background-color: #4ecca3;
+    color: #1a1a2e;
+    box-shadow: 0 0 15px #4ecca3;
+}
+
+/* Основной блок контента */
+.content {
+    background: #16213e;
+    padding: 40px;
+    border-radius: 20px;
+    border-bottom: 5px solid #4ecca3;
+    text-align: center;
+}
+
+.main-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #4ecca3;
+    margin: 20px 0;
+}
+
+h1 { color: #4ecca3; }
+h3 { margin-top: 30px; color: #fff; }
+
+ul, ol {
+    text-align: left;
+    display: inline-block;
+    line-height: 2;
+}
+
+.description {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #bdc3c7;
+}
+/* Сетка для мемов */
+.meme-grid {
+    display: flex;
+    flex-wrap: wrap; /* Чтобы мемы переносились на новую строку */
+    gap: 20px;       /* Расстояние между картинками */
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.meme-item {
+    background: #1a1a2e;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #4ecca3;
+    width: 300px; /* Фиксированная ширина карточки мема */
+}
+
+.meme-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    display: block;
+}
+
+.meme-item p {
+    font-size: 0.9em;
+    margin-top: 10px;
+    color: #4ecca3;
+}
